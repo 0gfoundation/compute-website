@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="0G Compute - Decentralized AI Compute Network. Access GPU power on-demand at 90% lower cost with verifiable execution.">
-    <title>0G Compute - Decentralized AI Compute</title>
+    <meta name="description" content="0G Compute - One OpenAI-compatible API for every AI model, backed by the decentralized 0G Compute Network. Verified runs, privacy on demand, zero platform fees.">
+    <title>0G Compute - Verifiable AI, One API</title>
 
     <!-- Google Analytics (GA4) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-9EDXBFBC1K"></script>
@@ -29,7 +29,6 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
     <!-- Chart.js for sparklines -->
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
     <!-- Shared Styles -->
     <link rel="stylesheet" href="css/variables.css">
@@ -64,9 +63,9 @@
             </div>
 
             <div class="nav-actions">
-                <a href="https://docs.0g.ai/developer-hub/building-on-0g/compute-network/inference" class="btn btn-primary" target="_blank">
-                    <i class="fa-solid fa-brain"></i>
-                    Access Compute
+                <a href="https://pc.0g.ai" class="btn btn-primary" target="_blank">
+                    <i class="fa-solid fa-key"></i>
+                    Get API Key
                 </a>
                 <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
                     <i class="fa-solid fa-bars"></i>
@@ -87,13 +86,13 @@
                     <span class="gradient-text">AI Compute</span>
                 </h1>
                 <p class="hero-subtitle animate-fade-up delay-1">
-                    0G Compute is the decentralized marketplace for AI inference and training. Access GPU power on-demand with verifiable execution and pay-per-use pricing.
+                    One OpenAI-compatible API for every AI model, served by the decentralized 0G Compute Network. Verified runs, privacy on demand, and zero platform fees.
                 </p>
                 <div class="hero-ctas animate-fade-up delay-2">
-                    <a href="https://docs.0g.ai/developer-hub/building-on-0g/compute-network/inference" class="btn btn-hero-primary btn-lg" target="_blank">
-                        Access Compute
+                    <a href="https://pc.0g.ai/dashboard/api-keys" class="btn btn-hero-primary btn-lg" target="_blank">
+                        Get API Key
                     </a>
-                    <a href="https://docs.0g.ai/developer-hub/building-on-0g/compute-network/inference" class="btn btn-hero-secondary btn-lg" target="_blank">
+                    <a href="https://pc.0g.ai/models" class="btn btn-hero-secondary btn-lg" target="_blank">
                         Browse Models
                     </a>
                 </div>
@@ -102,6 +101,68 @@
             <div class="hero-visual animate-fade-up delay-3">
                 <div class="hero-illustration">
                     <img src="assets/images/Illustration.png" alt="0G Compute - Decentralized AI Compute" class="storage-illustration" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Start Section -->
+    <section class="section" id="quickstart">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2 class="section-title">Switching costs one line</h2>
+                <p class="section-subtitle">Any tool that speaks the OpenAI API works with 0G Compute. Change the base URL and API key, nothing else.</p>
+            </div>
+
+            <div class="quickstart-grid animate-on-scroll">
+                <div class="quickstart-code">
+                    <div class="quickstart-code-header">
+                        <span class="quickstart-code-title"><i class="fa-solid fa-terminal"></i> cURL</span>
+                        <button class="quickstart-copy" id="quickstartCopy" type="button" aria-label="Copy code">
+                            <i class="fa-regular fa-copy"></i> Copy
+                        </button>
+                    </div>
+<pre class="quickstart-pre"><code id="quickstartCode">curl https://router-api.0g.ai/v1/chat/completions \
+  -H "Content-Type: application/json" \
+  -H "Authorization: Bearer sk-YOUR_API_KEY" \
+  -d '{
+    "model": "glm-5.3",
+    "messages": [{"role": "user", "content": "Hello!"}]
+  }'</code></pre>
+                </div>
+
+                <div class="quickstart-steps">
+                    <div class="quickstart-step">
+                        <span class="quickstart-step-number">1</span>
+                        <div>
+                            <h4>Get an API key</h4>
+                            <p>Connect a wallet at <a href="https://pc.0g.ai" target="_blank">pc.0g.ai</a>, deposit 0G tokens or pay in USD, and create a key.</p>
+                        </div>
+                    </div>
+                    <div class="quickstart-step">
+                        <span class="quickstart-step-number">2</span>
+                        <div>
+                            <h4>Point your client at the router</h4>
+                            <p>Set the base URL to <code>https://router-api.0g.ai/v1</code> in the OpenAI or Anthropic SDK, or in Claude Code.</p>
+                        </div>
+                    </div>
+                    <div class="quickstart-step">
+                        <span class="quickstart-step-number">3</span>
+                        <div>
+                            <h4>Pick a trust mode</h4>
+                            <p>Verified routes only to attested providers. Private runs inside TEE enclaves so nobody sees your data, not even 0G.</p>
+                        </div>
+                    </div>
+                    <div class="quickstart-links">
+                        <a href="https://docs.0g.ai/developer-hub/building-on-0g/compute-network/router/quickstart" class="btn btn-primary" target="_blank">
+                            <i class="fa-solid fa-book"></i>
+                            Full Quickstart
+                        </a>
+                        <a href="https://docs.0g.ai/developer-hub/building-on-0g/compute-network/router/clients/claude-code" class="btn btn-secondary" target="_blank">
+                            <i class="fa-solid fa-code"></i>
+                            Use with Claude Code
+                        </a>
+                    </div>
                 </div>
             </div>
         </div>
@@ -228,7 +289,7 @@
             </div>
 
             <div class="section-cta animate-on-scroll">
-                <a href="https://docs.0g.ai/developer-hub/building-on-0g/compute-network/inference" class="btn btn-primary btn-lg" target="_blank">
+                <a href="https://docs.0g.ai/developer-hub/building-on-0g/compute-network/router/quickstart" class="btn btn-primary btn-lg" target="_blank">
                     <i class="fa-solid fa-rocket"></i>
                     Run Your First Inference
                 </a>
@@ -241,7 +302,7 @@
         <div class="container">
             <div class="section-header animate-on-scroll">
                 <h2 class="section-title">Take Your AI Truly Onchain</h2>
-                <p class="section-subtitle">The 0G Service Marketplace connects builders to on-demand AI compute services, all powered by the 0G Compute network.</p>
+                <p class="section-subtitle">0G Private Computer connects builders to on-demand AI services, all served by independent providers on the 0G Compute network.</p>
             </div>
 
             <div class="services-list animate-on-scroll">
@@ -277,9 +338,9 @@
             </div>
 
             <div class="section-cta animate-on-scroll">
-                <a href="https://docs.0g.ai/developer-hub/building-on-0g/compute-network/inference" class="btn btn-primary btn-lg" target="_blank">
+                <a href="https://pc.0g.ai/models" class="btn btn-primary btn-lg" target="_blank">
                     <i class="fa-solid fa-arrow-right"></i>
-                    Explore the Service Marketplace
+                    Explore Models
                 </a>
             </div>
         </div>
@@ -317,8 +378,8 @@
                     <div class="feature-nav-item" data-feature="client-sdks">
                         <span class="feature-number">03</span>
                         <div class="feature-nav-content">
-                            <h4 class="feature-nav-title">Client SDKs</h4>
-                            <p class="feature-nav-desc">One-line integration handling signing, routing, and local verification for developers.</p>
+                            <h4 class="feature-nav-title">Compute Router</h4>
+                            <p class="feature-nav-desc">One OpenAI-compatible endpoint with unified billing, automatic failover, and an SDK for wallet-signed dApps.</p>
                             <div class="feature-nav-indicator"></div>
                         </div>
                     </div>
@@ -542,50 +603,67 @@
         <div class="container">
             <div class="section-header animate-on-scroll">
                 <h2 class="section-title">Metrics</h2>
-                <p class="section-subtitle">Live statistics from the 0G Compute network</p>
+                <p class="section-subtitle">Read live from the 0G Compute Router model catalog</p>
             </div>
 
             <div class="metrics-grid">
-                <div class="metric-card animate-on-scroll">
+                <div class="metric-card loading animate-on-scroll">
                     <div class="metric-header">
-                        <span class="metric-label">Active GPU Providers</span>
+                        <span class="metric-label">Models Available</span>
                         <span class="metric-status live">
                             <i class="fa-solid fa-circle"></i>
                             Live
                         </span>
                     </div>
-                    <div class="metric-chart">
-                        <canvas id="providersChart"></canvas>
-                    </div>
                     <div class="metric-value">
-                        <span class="metric-number" id="gpuProviders">0</span>
-                        <span class="metric-unit">providers</span>
+                        <span class="metric-number" id="modelsCount">0</span>
+                        <span class="metric-unit">models</span>
                     </div>
-                    <div class="metric-change positive" id="providersChange">
-                        <i class="fa-solid fa-arrow-up"></i>
-                        <span>+0%</span>
+                    <div class="metric-secondary">
+                        <span id="modelsDetail">chat, vision, video, speech, image, embeddings</span>
                     </div>
                 </div>
 
-                <div class="metric-card animate-on-scroll">
+                <div class="metric-card loading animate-on-scroll">
                     <div class="metric-header">
-                        <span class="metric-label">Avg. Cost Savings</span>
+                        <span class="metric-label">Verifiable Models</span>
                         <span class="metric-status live">
                             <i class="fa-solid fa-circle"></i>
                             Live
                         </span>
                     </div>
-                    <div class="metric-chart">
-                        <canvas id="savingsChart"></canvas>
-                    </div>
                     <div class="metric-value">
-                        <span class="metric-number" id="costSavings">0</span>
-                        <span class="metric-unit">%</span>
+                        <span class="metric-number" id="verifiableCount">0</span>
+                        <span class="metric-unit">TEE-attested</span>
                     </div>
                     <div class="metric-secondary">
-                        vs. cloud providers
+                        <span id="verifiableDetail">TeeML enclaves and TeeTLS official channels</span>
                     </div>
                 </div>
+
+                <div class="metric-card loading animate-on-scroll">
+                    <div class="metric-header">
+                        <span class="metric-label">Serving Providers</span>
+                        <span class="metric-status live">
+                            <i class="fa-solid fa-circle"></i>
+                            Live
+                        </span>
+                    </div>
+                    <div class="metric-value">
+                        <span class="metric-number" id="providersCount">0</span>
+                        <span class="metric-unit">provider slots</span>
+                    </div>
+                    <div class="metric-secondary">
+                        <span id="providersDetail">independent providers competing on price</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-cta animate-on-scroll">
+                <a href="https://pc.0g.ai/stats" class="btn btn-primary btn-lg" target="_blank">
+                    <i class="fa-solid fa-chart-line"></i>
+                    View Live Network Stats
+                </a>
             </div>
         </div>
     </section>
@@ -644,17 +722,17 @@
                         <i class="fa-solid fa-plus"></i>
                     </button>
                     <div class="faq-answer">
-                        <p>You can access models via the Web UI, CLI, or SDK. Deposit tokens into your account, select a model and provider, then submit your inference request. The SDK handles payment and verification automatically.</p>
+                        <p>Get an API key at <a href="https://pc.0g.ai" target="_blank">pc.0g.ai</a>, then point any OpenAI-compatible client at <code>https://router-api.0g.ai/v1</code>. The router picks a provider, handles billing, and fails over automatically. If you are building a browser dApp where the user's wallet must sign each request, use the <a href="https://docs.0g.ai/developer-hub/building-on-0g/compute-network/direct" target="_blank">Direct SDK</a> (Advanced mode) instead.</p>
                     </div>
                 </div>
 
                 <div class="faq-item animate-on-scroll">
                     <button class="faq-question" aria-expanded="false">
-                        <span>What verification method should I choose?</span>
+                        <span>Which trust mode should I choose?</span>
                         <i class="fa-solid fa-plus"></i>
                     </button>
                     <div class="faq-answer">
-                        <p>TEEML offers fastest verification with hardware-based attestation. OPML provides economic security with challenge periods. ZKML gives mathematical certainty but requires more compute. Choose based on your security and latency needs.</p>
+                        <p>Verified routes only to attested providers: TeeML enclaves or official model channels verified via TeeTLS, so you always know which model ran. Private goes further and runs sealed inside TEE GPU enclaves, so nobody can see your data, not even 0G. Set the mode per API key or override it per request with a header.</p>
                     </div>
                 </div>
 
@@ -674,7 +752,7 @@
                         <i class="fa-solid fa-plus"></i>
                     </button>
                     <div class="faq-answer">
-                        <p>Current models include DeepSeek V3.1, Qwen 2.5, GPT-OSS variants for chat, Whisper Large V3 for speech-to-text, and Flux Turbo for text-to-image. New models are added regularly.</p>
+                        <p>Over a hundred models across chat, vision, video generation, speech-to-text, text-to-image, and embeddings, including DeepSeek, GLM, MiniMax, Gemini, and Claude families. Browse the live catalog with pricing at <a href="https://pc.0g.ai/models" target="_blank">pc.0g.ai/models</a>.</p>
                     </div>
                 </div>
 
@@ -684,7 +762,7 @@
                         <i class="fa-solid fa-plus"></i>
                     </button>
                     <div class="faq-answer">
-                        <p>Pricing is market-driven based on supply and demand. Providers set their rates, and the network routes requests to optimal price-performance matches. On average, users save 90% compared to cloud providers.</p>
+                        <p>Providers set their own per-token rates and compete for requests, so there is no single-vendor markup, no top-up fee, and no premium for verified or private inference. You can pay in 0G tokens or in USD through Stripe. On average, users save 90% compared to cloud providers.</p>
                     </div>
                 </div>
             </div>
@@ -705,10 +783,10 @@
                         <i class="fa-solid fa-rocket"></i>
                     </div>
                     <h3>Users</h3>
-                    <p>Run AI inference at 90% lower cost than cloud providers.</p>
-                    <a href="https://docs.0g.ai/developer-hub/building-on-0g/compute-network/inference" class="btn btn-primary" target="_blank">
+                    <p>Get an API key and run verifiable AI inference at 90% lower cost than cloud providers.</p>
+                    <a href="https://pc.0g.ai" class="btn btn-primary" target="_blank">
                         <i class="fa-solid fa-arrow-right"></i>
-                        Start Computing
+                        Get API Key
                     </a>
                 </div>
 
@@ -730,7 +808,7 @@
                     </div>
                     <h3>Documentation</h3>
                     <p>Learn how to integrate 0G Compute into your stack.</p>
-                    <a href="https://docs.0g.ai/developer-hub/building-on-0g/compute-network/inference" class="btn btn-primary" target="_blank">
+                    <a href="https://docs.0g.ai/developer-hub/building-on-0g/compute-network/overview" class="btn btn-primary" target="_blank">
                         <i class="fa-solid fa-arrow-right"></i>
                         Read Docs
                     </a>
@@ -756,13 +834,17 @@
                         <a href="https://storage.0g.ai">Storage</a>
                         <a href="https://chain.0g.ai">Chain</a>
                         <a href="./">Compute</a>
+                        <a href="https://pc.0g.ai" target="_blank">Private Computer</a>
                         <a href="https://da.0g.ai">DA</a>
                     </div>
                     <div class="footer-column">
                         <h4>Developers</h4>
-                        <a href="https://docs.0g.ai" target="_blank">Documentation</a>
+                        <a href="https://docs.0g.ai/developer-hub/building-on-0g/compute-network/overview" target="_blank">Documentation</a>
+                        <a href="https://docs.0g.ai/developer-hub/building-on-0g/compute-network/router/quickstart" target="_blank">Quickstart</a>
+                        <a href="https://pc.0g.ai/playground/chat" target="_blank">Playground</a>
+                        <a href="https://pc.0g.ai/stats" target="_blank">Network Stats</a>
+                        <a href="https://github.com/0gfoundation/0g-compute-ts-sdk" target="_blank">SDK</a>
                         <a href="https://github.com/0gfoundation" target="_blank">GitHub</a>
-                        <a href="https://docs.0g.ai/developer-hub/building-on-0g/compute-network/inference" target="_blank">Run Inference</a>
                     </div>
                     <div class="footer-column">
                         <h4>Community</h4>
@@ -795,6 +877,7 @@
     <script src="js/animations.js"></script>
     <script src="js/compute-metrics.js"></script>
     <script src="js/compute-tabs.js"></script>
+    <script src="js/quickstart.js"></script>
     <script src="js/accordion.js"></script>
 </body>
 </html>
